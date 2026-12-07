@@ -17,7 +17,7 @@ Ask students to explain their reasoning aloud before writing their answer.
 
 ## Materials
 
-- Printed number lines (template in /resources/templates)
+- Printed number lines (template in resources/templates)
 - Whiteboard markers
 
 ## Assessment
