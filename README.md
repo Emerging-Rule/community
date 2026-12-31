@@ -33,6 +33,7 @@ No GitHub experience required. If you can edit a text file, you can contribute.
 | [Who Wrote This? AI, Authorship, and Your Voice](./lessons/sel-9-12-who-wrote-this-ai-authorship.md) — reflect on AI and creative voice | 9-12 | SEL / Digital Citizenship | English |
 | [El Jardin de Numeros / The Number Garden](./lessons/math-k3-el-jardin-de-numeros-bilingual.md) — counting and number sense with AI | K-3 | Math | Bilingual |
 | [The Scribe Who Forgot His Dreams](./lessons/cs-k12-the-scribe-who-forgot-his-dreams.md) — how AI can help warmly without remembering you (story; no devices required) | K-12 | CS / AI Literacy | English |
+| [Whose Order Is It?](./lessons/cs-6-8-whose-order-is-it.md) — students play an AI assistant and sort whose orders count (paper slips; no devices required) | 6-8 | CS / Digital Citizenship | English |
 
 [See all lessons](./lessons)
 
